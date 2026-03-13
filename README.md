@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hi, I'm Chhun Hour
 
-I'm an aspiring Cloud Engineer focused on building scalable, automated, and secure infrastructure. I am currently seeking a Cloud Engineering internship to apply my skills in real world environments.
+I'm a Computer Science student aspire to be a Cloud Engineer focused on building scalable, automated, and secure infrastructure. I am currently seeking a Cloud Engineering internship to apply my skills in real world environments.
 
 ### 🛠️ Core Stack & Tools
 
@@ -38,5 +38,5 @@ I'm an aspiring Cloud Engineer focused on building scalable, automated, and secu
 
 ### 📫 Let's Connect
 
-* **LinkedIn:** [www.linkedin.com/in/long-chhun-hour-979962316](Link)
+* **LinkedIn:** [Long Chhun Hour](https://www.linkedin.com/in/long-chhun-hour-979962316/)
 * **Email:** [ChhunhourLong@hotmail.com]
