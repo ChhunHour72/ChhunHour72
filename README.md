@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **ChhunHour72/ChhunHour72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,7 +13,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
 # Hi, I'm Chhun Hour
 
 I'm a Computer Science student aspire to be a Cloud Engineer focused on building scalable, automated, and secure infrastructure. I am currently seeking a Cloud Engineering internship to apply my skills in real world environments.
