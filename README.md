@@ -33,7 +33,6 @@ I'm a Computer Science student aspire to be a Cloud Engineer focused on building
 
 * Kubernetes fundamentals and container orchestration
 * AWS cost-optimization and security best practices
-* Docker 
 
 ### 📫 Let's Connect
 
